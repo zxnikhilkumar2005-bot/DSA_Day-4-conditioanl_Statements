@@ -1,4 +1,4 @@
- const prompt = require("prompt-sync")();
+const prompt = require("prompt-sync")();
 // let makes = Number(prompt("Enter your makes: "))
 
 // if (makes>85 && makes<=95)console.log("excellent");
@@ -15,7 +15,7 @@
 //     console.log(`${Number_b} is bigger then ${Number_a}`)
 // }else{
 //     console.log("Bhot number are equle ");
-    
+
 // }
 
 //11 Accpt an number form use and check whether it is an even nunber or odd. 
@@ -69,4 +69,51 @@
 //   5001-7000       5%
 //   7001-9000       10%
 //  more than 9000   20%
+// let amount = Number(prompt("Enter amount: "))//100 
+// let five_percentage = (5*amount) / 100;
+// let ten_percentage = (10 * amount) / 100;
+// let twenty_percentage = (20 * amount) / 100;
+
+// if (amount >= 0 && amount <= 5000) console.log(`The totale pay amount is ${amount}`);
+// else if (amount >= 5001 && amount <= 7000) console.log(`The totale pay amount is ${Math.round(amount - five_percentage)}`);
+// else if (amount >= 7001 && amount <= 9000) console.log(`The totale pay amount is ${Math.round(amount - ten_percentage)}`);
+// else console.log(`The totale pay amount is ${Math.round(amount - twenty_percentage)}`);
+
+//     UNIT             PRICE 
+
+
+//  up to 100            4.2/unit 
+//  101 to 200           6/unit 
+//  201 to 400           8/unit 
+//  more than 400       13 /unit 
+
+// let unit = Number(prompt("Enter usit "));
+
+// let six_unit = (100*4.2) + ((unit-100)*6);
+// let eight_unit = (100*4.2) +(100*6) + ((unit-200)*8);
+
+// let Thirteen_unit = (100*4.2)+(100*6) + (200*8) + ((unit-400)*13);
+
+
+// if (unit>=100 && unit<=100)console.log(`The pay amount is:  ${(unit*4.2)}`);
+// else if(unit>=101 && unit<200)console.log(`The pay amount is: ${six_unit}`);
+// else if(unit>=201 && unit<400)console.log(`The pay amount is: ${eight_unit}`);
+// else console.log(`The pay amount is: ${Thirteen_unit}`);
+
+//Q17 Counting number of day in a given month of a year 
+
+let month = Number(prompt("Enter the month: "));
+let year = Number(prompt("Enter the year: "));
+
+let Day = 0;
+if (month == 2) {
+    if ((year % 400==0)||(year%4==0 & year %100 !=0)) {
+        Day = 29;
+    } else Day = 28;
+}else if(month ==1 || month == 3 || month == 5 || month == 7 || month == 8 || month== 10 || month ==12 ){
+    Day = 31
+}else
+    Day = 30;
+
+console.log(Day);
 
