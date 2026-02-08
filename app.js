@@ -95,25 +95,47 @@ const prompt = require("prompt-sync")();
 // let Thirteen_unit = (100*4.2)+(100*6) + (200*8) + ((unit-400)*13);
 
 
-// if (unit>=100 && unit<=100)console.log(`The pay amount is:  ${(unit*4.2)}`);
-// else if(unit>=101 && unit<200)console.log(`The pay amount is: ${six_unit}`);
-// else if(unit>=201 && unit<400)console.log(`The pay amount is: ${eight_unit}`);
+// if (unit>=0 && unit<=100)console.log(`The pay amount is:  ${(unit*4.2)}`);
+// else if(unit>=101 && unit<=200)console.log(`The pay amount is: ${six_unit}`);
+// else if(unit>=201 && unit<=400)console.log(`The pay amount is: ${eight_unit}`);
 // else console.log(`The pay amount is: ${Thirteen_unit}`);
 
 //Q17 Counting number of day in a given month of a year 
 
-let month = Number(prompt("Enter the month: "));
-let year = Number(prompt("Enter the year: "));
+// let month = Number(prompt("Enter the month: "));
+// let year = Number(prompt("Enter the year: "));
 
-let Day = 0;
-if (month == 2) {
-    if ((year % 400==0)||(year%4==0 & year %100 !=0)) {
-        Day = 29;
-    } else Day = 28;
-}else if(month ==1 || month == 3 || month == 5 || month == 7 || month == 8 || month== 10 || month ==12 ){
-    Day = 31
-}else
-    Day = 30;
+// let Day = 0;
+// if (month == 2) {
+//     if ((year % 400==0)||(year%4==0 & year %100 !=0)) {
+//         Day = 29;
+//     } else Day = 28;
+// }else if(month ==1 || month == 3 || month == 5 || month == 7 || month == 8 || month== 10 || month ==12 ){
+//     Day = 31
+// }else
+//     Day = 30;
 
-console.log(Day);
+// console.log(Day);
+
+// let a = 5;
+// let b = 10;
+// let result = (a > b) ? a + b : a - b;
+// console.log((result));
+
+
+// let x = 1;
+// if (x) {
+//     console.log("Truthy");
+// } else {
+//     console.log("Falsy");
+// }
+
+
+let a = 5;
+let b = "5";
+if (a === b) {
+    console.log("Equal");
+} else {
+    console.log("Not Equal");
+}
 
